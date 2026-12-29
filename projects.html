@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Portfolio — MIKFAH TECH</title>
+  <meta name="description" content="Explore MIKFAH TECH software engineering, artificial intelligence, and education technology projects." />
+  <meta property="og:title" content="Projects &amp; Portfolio — MIKFAH TECH" />
+  <meta property="og:description" content="Showcase of MIKFAH TECH software systems, AI accessibility interface and school administration platform." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/assets/aistudio/image_50380f91.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link" aria-label="MIKFAH TECH Home">
+        <span class="brand-logo-badge">
+          <img src="/assets/aistudio/image_50380f91.png" alt="MIKFAH TECH logo" width="44" height="44" />
+        </span>
+        <span class="brand-wordmark">MIKFAH TECH<span class="brand-wordmark-dot">.</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="./index.html" class="nav-link-clean">Home</a>
+        <a href="./about.html" class="nav-link-clean">About</a>
+        <a href="./services.html" class="nav-link-clean">Services</a>
+        <a href="./projects.html" class="nav-link-clean active" aria-current="page">Projects</a>
+        <a href="./contact.html" class="nav-link-clean">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./contact.html" class="btn-clon-primary btn-clon-sm d-none d-lg-inline-flex">Let's Work Together</a>
+        <button type="button" id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Mobile navigation">
+    <a href="./index.html" class="mobile-nav-link">Home <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    <a href="./about.html" class="mobile-nav-link">About <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    <a href="./services.html" class="mobile-nav-link">Services <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    <a href="./projects.html" class="mobile-nav-link active" aria-current="page">Projects <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    <a href="./contact.html" class="mobile-nav-link">Contact <i class="bi bi-chevron-right" aria-hidden="true"></i></a>
+    <div class="mt-4">
+      <a href="./contact.html" class="btn-clon-primary w-100">Let's Work Together</a>
+    </div>
+  </nav>
+
+  <main id="mainContent">
+    <!-- Page Hero — Dark Navy -->
+    <section class="page-hero on-dark">
+      <div class="container">
+        <div class="col-lg-8 hero-anim-1">
+          <span class="section-label">Portfolio</span>
+          <h1>Software Systems &amp; Digital Work</h1>
+          <p class="lead-copy mt-3 mb-0">
+            Selected work spanning pharmacy inventory management, accessibility interfaces and school administration platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Bar & Alternating Portfolio Showcase — Crisp White -->
+    <section class="section-space surface-white">
+      <div class="container">
+        <div class="d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 pb-4 mb-5 border-bottom" style="border-color: var(--border-light) !important;">
+          <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="software" aria-pressed="false">Software Development</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">Artificial Intelligence</button>
+            <button type="button" class="filter-btn" data-filter="edtech" aria-pressed="false">Education Technology</button>
+          </div>
+          <p id="projectCountText" class="small text-muted mb-0 tabular-nums">Showing 3 projects</p>
+        </div>
+
+        <div id="projectsList">
+          <!-- Project 1: Media Left, Copy Right -->
+          <article class="showcase-item reveal" data-category="software">
+            <div class="row g-4 g-lg-5 align-items-center">
+              <div class="col-lg-7">
+                <figure class="showcase-media">
+                  <img src="./assets/images/mcare-pharmacy-dashboard.png" alt="MCare Pharmacy Inventory Management System desktop dashboard displaying inventory overview, product table and low-stock alerts" width="1280" height="760" data-fallback-title="MCare Pharmacy Inventory Management System" />
+                </figure>
+              </div>
+              <div class="col-lg-5 showcase-copy">
+                <div class="meta-line">
+                  <span class="meta-category">Software Development</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Inventory Operations</span>
+                </div>
+                <h3>MCare Pharmacy Inventory Management System</h3>
+                <p>A complete inventory management solution designed for MCare Pharmacy to support stock monitoring, low-stock alerts, product organisation and day-to-day operations.</p>
+                <ul class="showcase-features">
+                  <li>Inventory overview</li>
+                  <li>Product management table</li>
+                  <li>Stock level monitoring</li>
+                  <li>Product category tracking</li>
+                </ul>
+                <div class="showcase-tech mb-0">Web Application Architecture · Inventory Workflow · Admin UI</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Copy Left, Media Right -->
+          <article class="showcase-item reveal" data-category="ai">
+            <div class="row g-4 g-lg-5 align-items-center">
+              <div class="col-lg-5 order-2 order-lg-1 showcase-copy">
+                <div class="meta-line">
+                  <span class="meta-category">Artificial Intelligence</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Accessibility Interface</span>
+                </div>
+                <h3>AI Sign Language Communication Application</h3>
+                <p>An AI-focused accessibility application exploring how speech recognition, captioning and 3D avatar representation can bridge communication gaps between deaf and hearing people.</p>
+                <ul class="showcase-features">
+                  <li>Speech input capture</li>
+                  <li>3D signing avatar viewport</li>
+                  <li>Accessibility control toggles</li>
+                  <li>Live caption transcript</li>
+                </ul>
+                <div class="showcase-tech mb-0">AI Interface Architecture · Speech Input · 3D Avatar Display</div>
+              </div>
+              <div class="col-lg-7 order-1 order-lg-2">
+                <figure class="showcase-media">
+                  <img src="./assets/images/ai-sign-language.png" alt="AI Sign Language Communication Application showing a 3D avatar, speech waveform input and accessibility toggles" width="1280" height="760" data-fallback-title="AI Sign Language Communication Application" />
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Media Left, Copy Right -->
+          <article class="showcase-item reveal" data-category="edtech">
+            <div class="row g-4 g-lg-5 align-items-center">
+              <div class="col-lg-7">
+                <figure class="showcase-media">
+                  <img src="./assets/images/school-management-dashboard.png" alt="School Management System desktop administration portal showing student records, attendance trends and academic reporting" width="1280" height="760" data-fallback-title="School Management System" />
+                </figure>
+              </div>
+              <div class="col-lg-5 showcase-copy">
+                <div class="meta-line">
+                  <span class="meta-category">Education Technology</span>
+                  <span class="sep" aria-hidden="true">·</span>
+                  <span>Mikfah Tech Product Concept</span>
+                </div>
+                <h3>School Management System</h3>
+                <p>A Mikfah Tech-developed school administration platform concept bringing student management, staff directories, attendance, examination results, school fees and academic reporting into one unified portal.</p>
+                <ul class="showcase-features">
+                  <li>Student &amp; staff management</li>
+                  <li>Attendance &amp; exam results</li>
+                  <li>School fee scheduling</li>
+                  <li>Academic reporting charts</li>
+                </ul>
+                <div class="showcase-tech mb-0">EdTech Platform Architecture · Modular Admin UI · Reporting</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section-space surface-offwhite">
+      <div class="container">
+        <div class="cta-band on-dark reveal-scale">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <h2>Planning a Similar System or Website?</h2>
+              <p class="mt-2 mb-0 lead-copy">Reach out to discuss your scope, requirements and timeline directly with MIKFAH TECH.</p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="./contact.html" class="btn-clon-primary">
+                Start a Project
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a href="./index.html" class="brand-link mb-3" aria-label="MIKFAH TECH Home">
+            <span class="brand-logo-badge brand-logo-badge-footer">
+              <img src="/assets/aistudio/image_50380f91.png" alt="MIKFAH TECH logo" width="48" height="48" />
+            </span>
+            <span class="brand-wordmark brand-wordmark-footer">MIKFAH TECH<span class="brand-wordmark-dot">.</span></span>
+          </a>
+          <p class="mb-0" style="max-width: 30ch; color: var(--text-on-dark-subtle);">Building technology that solves real problems.</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./projects.html">Projects</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-list">
+            <li><a href="./services.html#custom-software">Software Development</a></li>
+            <li><a href="./services.html#web-development">Web Development</a></li>
+            <li><a href="./services.html#ai-solutions">AI Solutions</a></li>
+            <li><a href="./services.html#business-systems">Business Systems</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-list">
+            <li><a href="mailto:mikfahtech@gmail.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>mikfahtech@gmail.com</a></li>
+            <li><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="tel:+2349069384731">09069384731</a> / <a href="tel:+2347089459265">07089459265</a></li>
+            <li class="footer-muted-text"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Head Office: Abubakar Usman Road, Jama'a, Zango Shanu, Zaria, Kaduna State, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 MIKFAH TECH. All Rights Reserved.</span>
+        <span>MIKFAH TECH &mdash; Technology &amp; Software Development</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="./assets/js/clon-core.js"></script>
+  <script src="./assets/js/projects-data.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
